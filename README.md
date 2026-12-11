@@ -1,4 +1,7 @@
-# Hi, I'm Fradrick Arockia Raj 👋
+<p align="center">
+  <img src="./profile-banner.png" width="100%" alt="Fradrick - Full Stack Developer">
+</p>
+Hi, I'm Fradrick Arockia Raj 👋
 
 ### Full Stack Developer | React.js | Node.js | Generative AI
 
