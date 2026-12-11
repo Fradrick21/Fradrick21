@@ -134,7 +134,7 @@ React.js · Node.js · Express.js · MongoDB
 
 React.js · Node.js · Express.js · MongoDB · JWT
 
-🔗 [View Source Code](YOUR_6G_GITHUB_REPOSITORY_URL)
+🔗 [View Source Code](https://github.com/Fradrick21/6G-clothing.git)
 
 </td>
 </tr>
@@ -151,7 +151,7 @@ React.js · Node.js · Express.js · MongoDB · JWT
 
 **Tech Stack:** Python · FastAPI · Hugging Face
 
-*GitHub repository coming soon.*
+🔗 [View Source Code](https://github.com/Fradrick21/ai-resume-analyzer.git)
 
 </td>
 </tr>
