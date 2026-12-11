@@ -96,3 +96,14 @@ I build scalable business applications and modern web experiences using the MERN
 
 *GitHub repository coming soon.*
 
+
+## 🤝 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/fradrick-arockia-raj-a-a15695297/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:fradrickraj21@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
