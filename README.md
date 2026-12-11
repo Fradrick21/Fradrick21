@@ -42,3 +42,57 @@ I build scalable business applications and modern web experiences using the MERN
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
+
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=Fradrick21&show_icons=true&theme=default&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fradrick21&layout=compact&langs_count=6&theme=default&hide_border=true" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Fradrick21&theme=default&hide_border=true" />
+</p>
+
+
+
+## 🚀 Featured Projects
+
+### 1. GoBook Suite – Business Management System
+**Role:** MERN Stack Developer at Gobright
+
+- Contributed to developing a comprehensive business management platform.
+- Worked on Billing, Inventory, Accounting, GST, CRM and Marketing modules.
+- Developed reusable UI components and REST API integrations.
+
+**Tech Stack:** React.js | Node.js | Express.js | MongoDB
+
+*Company project – Source code is private.*
+
+---
+
+### 2. 6G Clothing – E-commerce Platform
+
+- Developed a full-stack e-commerce application.
+- Built product management and shopping functionalities.
+- Implemented authentication and admin dashboard features.
+
+**Tech Stack:** React.js | Node.js | Express.js | MongoDB | JWT
+
+🔗 [View Source Code](YOUR_6G_GITHUB_REPOSITORY_URL)
+
+---
+
+### 3. Resume Analyzer – Generative AI
+**Status:** In Progress
+
+- Building an AI-powered resume analysis application.
+- Exploring LLM integration and intelligent resume processing.
+- Developing backend APIs using Python and FastAPI.
+
+**Tech Stack:** Python | FastAPI | Hugging Face
+
+*GitHub repository coming soon.*
+
