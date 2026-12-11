@@ -15,3 +15,30 @@ I build scalable business applications and modern web experiences using the MERN
 - 🔌 Built and integrated 160+ REST API endpoints
 - 🤖 Exploring GenAI, LLMs, RAG, LangChain and AI Agents
 - 🐍 Learning Python and open-source AI technologies
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+### 💻 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,redux" />
+</p>
+
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python" />
+</p>
+
+### 🗄️ Database
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgresql" />
+</p>
+
+### 🤖 Generative AI
+`LLMs` `RAG` `Hugging Face` `LangChain` `AI Agents` `Prompt Engineering` `n8n`
+
+### 🔧 Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+</p>
