@@ -139,7 +139,42 @@ React.js · Node.js · Express.js · MongoDB · JWT
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+### 🤖 Resume Analyzer
+
+**Generative AI Application** · <b>Completed</b>
+
+- Developed an AI-powered resume analysis application.
+- Integrated LLMs for intelligent resume processing.
+- Developed backend APIs using Python and FastAPI.
+
+**Tech Stack**
+
+Python · FastAPI · Hugging Face
+
+🔗 [View Source Code](https://github.com/Fradrick21/ai-resume-analyzer.git)
+
+</td>
+<td width="50%" valign="top">
+
+### 💬 AI Customer Support Assistant
+
+**Generative AI & RAG Application** · <b>Completed</b>
+
+- Developed a RAG-based customer support chatbot using local AI models.
+- Implemented document embeddings, semantic search and vector retrieval.
+- Integrated Python policy validation and FastAPI with a responsive React.js interface.
+
+**Tech Stack**
+
+Python · FastAPI · LangChain · Ollama · Qwen · ChromaDB · React.js
+
+🔗 [View Source Code](https://github.com/Fradrick21/Ai_customer_support.git)
+
+</td>
+</tr>
+</table>
 
 ### 🤖 Resume Analyzer
 
