@@ -87,12 +87,13 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=Fradrick21&show_icons=true&theme=default&hide_border=true" height="180" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fradrick21&layout=compact&langs_count=6&theme=default&hide_border=true" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api?username=Fradrick21&show_icons=true&include_all_commits=true&theme=default&hide_border=true&cache_seconds=21600" height="180" />
+
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Fradrick21&layout=compact&langs_count=8&theme=default&hide_border=true&cache_seconds=21600" height="180" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Fradrick21&theme=default&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=Fradrick21&theme=default&hide_border=true&timezone=Asia%2FKolkata" />
 </p>
 
 ---
