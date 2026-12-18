@@ -176,23 +176,6 @@ Python · FastAPI · LangChain · Ollama · Qwen · ChromaDB · React.js
 </td>
 </tr>
 </table>
-
-### 🤖 Resume Analyzer
-
-**Generative AI Application** · <b>In Progress</b>
-
-- Building an AI-powered resume analysis application.
-- Exploring LLM integration and intelligent resume processing.
-- Developing backend APIs using Python and FastAPI.
-
-**Tech Stack:** Python · FastAPI · Hugging Face
-
-🔗 [View Source Code](https://github.com/Fradrick21/ai-resume-analyzer.git)
-
-</td>
-</tr>
-</table>
-
 ---
 
 ## 🤝 Connect With Me
